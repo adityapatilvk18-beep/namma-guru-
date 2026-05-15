@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nimma Guru</string>
+    <string name="app_tagline">Knowledge is the greatest gift — ಜ್ಞಾನ ದಾನ</string>
+
+    <!-- Auth -->
+    <string name="sign_in">Sign In</string>
+    <string name="create_account">Create Account</string>
+    <string name="email">Email Address</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="village">Village / Town</string>
+    <string name="i_am_a_student">I am a Student</string>
+    <string name="i_am_a_guru">I am a Guru (Mentor)</string>
+    <string name="continue_as_guest">Continue as Guest</string>
+
+    <!-- Home -->
+    <string name="featured_gurus">Featured Gurus</string>
+    <string name="find_by_subject">Find by Subject</string>
+    <string name="wall_of_fame">Wall of Fame</string>
+    <string name="view_all">View All</string>
+    <string name="search_guru">Search for a Guru…</string>
+
+    <!-- Search -->
+    <string name="search_hint">Name, village, subject…</string>
+    <string name="no_results">No Gurus found.\nTry a different search.</string>
+    <string name="filter_by_skill">Filter by skill</string>
+
+    <!-- Guru Profile -->
+    <string name="guru_profile">Guru Profile</string>
+    <string name="name_english">Name (English)</string>
+    <string name="name_kannada">Name (ಕನ್ನಡ)</string>
+    <string name="bio_english">About You (English)</string>
+    <string name="bio_kannada">About You (ಕನ್ನಡ)</string>
+    <string name="profession">Profession (e.g. Retired Teacher)</string>
+    <string name="years_experience">Years of Experience</string>
+    <string name="street">Street / Area</string>
+    <string name="phone">Phone Number (optional)</string>
+    <string name="select_skills">Select Your Skills</string>
+    <string name="free_hours">Your Free Teaching Hours</string>
+    <string name="add_photo">Tap to add photo</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="day">Day</string>
+    <string name="from">From (e.g. 10:00 AM)</string>
+    <string name="to">To (e.g. 12:00 PM)</string>
+    <string name="add_hour">Add Hour</string>
+
+    <!-- Calendar -->
+    <string name="class_calendar">Class Calendar</string>
+    <string name="upcoming_sessions">Upcoming Sessions</string>
+    <string name="no_sessions_today">No sessions on this day.</string>
+    <string name="samudaya_bhavana">Samudaya Bhavana</string>
+
+    <!-- Appreciation -->
+    <string name="say_thank_you">Say Thank You 🙏</string>
+    <string name="your_message">Your Message (English)</string>
+    <string name="your_message_kannada">Your Message (ಕನ್ನಡ – optional)</string>
+    <string name="post_thank_you">Post Thank You Note</string>
+    <string name="make_public">Make this public</string>
+
+    <!-- Wall of Fame -->
+    <string name="wall_of_fame_subtitle">Our most appreciated Gurus — Thank you for your Gyaan-Daan!</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="language">Language</string>
+    <string name="english">English</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+    <string name="text_size">Text Size</string>
+    <string name="notifications">Enable Notifications</string>
+    <string name="save_settings">Save Settings</string>
+
+    <!-- Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_fame">Wall of Fame</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Misc -->
+    <string name="verified">✓ Verified</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="edit_guru_profile">Edit Guru Profile</string>
+    <string name="gyaan_daan">Gyaan-Daan (ಜ್ಞಾನ ದಾನ)</string>
+    <string name="loading">Loading…</string>
+</resources>

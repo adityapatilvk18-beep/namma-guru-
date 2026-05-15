@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="days_of_week">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+
+    <string-array name="skill_categories">
+        <item>All</item>
+        <item>Science</item>
+        <item>Language</item>
+        <item>Technology</item>
+        <item>Vocational</item>
+        <item>Arts</item>
+        <item>Health</item>
+        <item>Social</item>
+        <item>Life Skills</item>
+    </string-array>
+</resources>

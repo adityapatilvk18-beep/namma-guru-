@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors - Warm Saffron/Turmeric inspired by Karnataka culture -->
+    <color name="colorPrimary">#E65100</color>
+    <color name="colorPrimaryDark">#BF360C</color>
+    <color name="colorPrimaryLight">#FFCCBC</color>
+    <color name="colorSecondary">#2E7D32</color>
+    <color name="colorSecondaryLight">#A5D6A7</color>
+    <color name="colorAccent">#F57F17</color>
+
+    <!-- Backgrounds -->
+    <color name="bgPrimary">#FFFDF7</color>
+    <color name="bgCard">#FFFFFF</color>
+    <color name="bgSecondary">#FFF8E1</color>
+    <color name="bgDark">#1A1209</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#1A1209</color>
+    <color name="textSecondary">#6D5A3C</color>
+    <color name="textHint">#BBA882</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+
+    <!-- Status -->
+    <color name="colorSuccess">#2E7D32</color>
+    <color name="colorError">#C62828</color>
+    <color name="colorWarning">#F57F17</color>
+
+    <!-- Medal Colors -->
+    <color name="gold">#FFD700</color>
+    <color name="silver">#C0C0C0</color>
+    <color name="bronze">#CD7F32</color>
+
+    <!-- Shimmer -->
+    <color name="shimmerBase">#F5EDD8</color>
+    <color name="shimmerHighlight">#FFFDF7</color>
+
+    <!-- Chip Colors -->
+    <color name="chipBackground">#FFF3E0</color>
+    <color name="chipText">#E65100</color>
+    <color name="chipSelectedBg">#E65100</color>
+    <color name="chipSelectedText">#FFFFFF</color>
+
+    <!-- Bottom Nav -->
+    <color name="bottomNavSelected">#E65100</color>
+    <color name="bottomNavUnselected">#BBA882</color>
+
+    <!-- Calendar -->
+    <color name="calendarSelected">#E65100</color>
+    <color name="calendarToday">#FFF3E0</color>
+    <color name="calendarDot">#2E7D32</color>
+
+    <!-- Divider -->
+    <color name="divider">#F0E6D3</color>
+
+    <!-- Verified Badge -->
+    <color name="verifiedBlue">#1565C0</color>
+</resources>

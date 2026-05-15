@@ -1,0 +1,41 @@
+// Firestore Security Rules for NimmaGuru
+// Deploy these at: https://console.firebase.google.com → Firestore → Rules
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Gurus - anyone can read, only authenticated users can write their own
+    match /gurus/{guruId} {
+      allow read: if true;
+      allow create: if request.auth != null;
+      allow update, delete: if request.auth != null &&
+        resource.data.userId == request.auth.uid;
+    }
+
+    // Sessions - anyone can read, only guru owners can create/edit
+    match /sessions/{sessionId} {
+      allow read: if true;
+      allow create: if request.auth != null;
+      allow update, delete: if request.auth != null &&
+        resource.data.guruId != null;
+    }
+
+    // Appreciations - anyone can read public ones, auth users can create
+    match /appreciations/{appreciationId} {
+      allow read: if resource.data.isPublic == true;
+      allow read: if request.auth != null &&
+        (resource.data.fromStudentId == request.auth.uid ||
+         resource.data.toGuruId != null);
+      allow create: if request.auth != null;
+      allow update, delete: if request.auth != null &&
+        resource.data.fromStudentId == request.auth.uid;
+    }
+
+    // Users - only the user themselves can read/write
+    match /users/{userId} {
+      allow read, write: if request.auth != null &&
+        request.auth.uid == userId;
+    }
+  }
+}

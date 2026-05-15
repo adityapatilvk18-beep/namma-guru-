@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ನಿಮ್ಮ ಗುರು</string>
+    <string name="app_tagline">ಜ್ಞಾನ ದಾನ — Knowledge is the greatest gift</string>
+    <string name="sign_in">ಸೈನ್ ಇನ್</string>
+    <string name="create_account">ಖಾತೆ ರಚಿಸಿ</string>
+    <string name="search_hint">ಹೆಸರು, ಗ್ರಾಮ, ವಿಷಯ…</string>
+    <string name="featured_gurus">ವಿಶೇಷ ಗುರುಗಳು</string>
+    <string name="wall_of_fame">ಕೀರ್ತಿ ಗೋಡೆ</string>
+    <string name="class_calendar">ತರಗತಿ ಕ್ಯಾಲೆಂಡರ್</string>
+    <string name="say_thank_you">ಧನ್ಯವಾದ ಹೇಳಿ 🙏</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್ಸ್</string>
+    <string name="save_settings">ಉಳಿಸಿ</string>
+    <string name="language">ಭಾಷೆ</string>
+    <string name="no_sessions_today">ಈ ದಿನ ತರಗತಿಗಳಿಲ್ಲ.</string>
+    <string name="no_results">ಯಾವ ಗುರುಗಳೂ ಸಿಗಲಿಲ್ಲ.\nಬೇರೆ ಹುಡುಕಾಟ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="wall_of_fame_subtitle">ನಮ್ಮ ಅತ್ಯಂತ ಪ್ರಶಂಸಿತ ಗುರುಗಳು — ಜ್ಞಾನ ದಾನಕ್ಕೆ ಧನ್ಯವಾದ!</string>
+    <string name="verified">✓ ದೃಢೀಕೃತ</string>
+    <string name="sign_out">ಸೈನ್ ಔಟ್</string>
+    <string name="loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="guru_profile">ಗುರು ಪ್ರೊಫೈಲ್</string>
+    <string name="save_profile">ಪ್ರೊಫೈಲ್ ಉಳಿಸಿ</string>
+</resources>

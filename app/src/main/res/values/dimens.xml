@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+
+    <!-- Large touch targets for elderly users -->
+    <dimen name="touch_target_min">48dp</dimen>
+    <dimen name="touch_target_large">56dp</dimen>
+
+    <!-- Text sizes - larger for accessibility -->
+    <dimen name="text_sm">13sp</dimen>
+    <dimen name="text_body">15sp</dimen>
+    <dimen name="text_subheading">17sp</dimen>
+    <dimen name="text_heading">20sp</dimen>
+    <dimen name="text_display">28sp</dimen>
+
+    <!-- Photo sizes -->
+    <dimen name="photo_sm">40dp</dimen>
+    <dimen name="photo_md">64dp</dimen>
+    <dimen name="photo_lg">96dp</dimen>
+    <dimen name="photo_xl">120dp</dimen>
+    <dimen name="photo_featured">72dp</dimen>
+
+    <!-- Bottom nav height -->
+    <dimen name="bottom_nav_height">64dp</dimen>
+
+    <!-- Featured card width -->
+    <dimen name="featured_card_width">220dp</dimen>
+    <dimen name="featured_card_height">280dp</dimen>
+</resources>
